@@ -31,7 +31,9 @@ End
 ## 4. A Case Study:
 
 ### 4.1. Setup:
-In this hypothetical case study, we consider a two-group Phase 3 clinical trial with 700 patients per group to evaluate efficacy and safety of a treatment versus placebo. The number of SAs $m$ is evaluated at $20$, and the number of AE variables $n$ within each SA is $10$. The nominal level for FDR control is set as $\alpha = 5\%$. 
+In this hypothetical case study, we consider a two-group Phase 3 clinical trial with 700 patients per group to evaluate efficacy and safety of a treatment versus placebo. The number of SAs $m$ is evaluated at $20$, and the number of AE variables $n$ within each SA is $10$. The nominal level for FDR control is set as $\alpha = 5\%$. When simulating data, we consider two AE terms within $SA_1$ and one AE term within $SA_2$ having much higher numbers in the treatment group than placebo. 
+
+
 
 ## Reference:
 
