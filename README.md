@@ -21,9 +21,9 @@ The following figure provides a graphical diagram of this two-layer Synergy Area
 The following algorithm streamlines the process of evaluating all SAs to check for potential safety concerns. Step 1 implements the procedure of the first layer to provide adjustment within each SA. Next, Step 2 follows the second layer to control FDR across all SAs. Finally, Step 3 conducts a decision-making process to evaluate if a specific SA has any safety findings. 
 
 1. For each $\text{SA}_i$, $i = 1, ..., m$, do
-  1. Compute the raw $p$-value $p_{i, j}$ for each of the AE variable $j$ within this $\text{SA}_i$ ($j = 1, ..., n_i$).
-  2. Compute the adjusted $p$-values $\left(\widetilde{p}_{i, 1}, \widetilde{p}_{i, 2}, ..., \widetilde{p}_{i, n_i}\right)$ from $n_i$ raw $p$-values based on the Holm procedure.
-  3. Sort adjusted $p$-values in ascending order, and assign the second smallest adjusted $p$-value to $\breve{p}_i$ as $\breve{p}_i = \widetilde{p}^{(2)}_{i}$. 
+	1. Compute the raw $p$-value $p_{i, j}$ for each of the AE variable $j$ within this $\text{SA}_i$ ($j = 1, ..., n_i$).
+	2. Compute the adjusted $p$-values $\left(\widetilde{p}_{i, 1}, \widetilde{p}_{i, 2}, ..., \widetilde{p}_{i, n_i}\right)$ from $n_i$ raw $p$-values based on the Holm procedure.
+	3. Sort adjusted $p$-values in ascending order, and assign the second smallest adjusted $p$-value to $\breve{p}_i$ as $\breve{p}_i = \widetilde{p}^{(2)}_{i}$. 
 		End
 2. Compute $q$-values $\left({q}_{1}, {q}_{2}, ..., {q}_{m}\right)$ from $\left(\breve{p}_{1}, \breve{p}_{2}, ..., \breve{p}_{m}\right)$ from all $m$ SAs based on Benjamini-Hochberg (BH) or Benjamini-Yekutieli (BY) procedure.   
 3. Declare that an $\text{SA}_i$ ($i = 1, ..., m$) has safety signals, if ${q}_{i} \leq \alpha$.  
