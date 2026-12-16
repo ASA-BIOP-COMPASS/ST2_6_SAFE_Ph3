@@ -12,9 +12,9 @@ Some quantitative methods are available to control the error rate of false posit
 
 ### 3.1. A two-layer Structure:
 
-Suppose that there are $m$ Synergy Areas (SAs) of interest, which are denoted as $SA_1$, , ..., $\text{SA}_m$. Its specific choice is flexible, and depends on the clinical interpretation of the safety profile. For example, one may use the System Organ Class (SOC), which is the highest level of adverse event (AE) coding terms in MedDRA (Medical Dictionary for Regulatory Activities), or the high-level group term in MedDRA. Some other candidate classifications are: the severity scale of AE, causality of AE to the study drug, corresponding action taken with the study drug, etc. Within each $\text{SA}_i$ ($i = 1, ..., m$), we have $n_i$ AE variables $V_{i, 1}$, $V_{i, 2}$, ..., $V_{i, n_i}$. 
+Suppose that there are $m$ Synergy Areas (SAs) of interest, which are denoted as $SA_1$, $SA_2$, ..., $SA_m$. Its specific choice is flexible, and depends on the clinical interpretation of the safety profile. For example, one may use the System Organ Class (SOC), which is the highest level of adverse event (AE) coding terms in MedDRA (Medical Dictionary for Regulatory Activities), or the high-level group term in MedDRA. Some other candidate classifications are: the severity scale of AE, causality of AE to the study drug, corresponding action taken with the study drug, etc. Within each $SA_i$ ($i = 1, ..., m$), we have $n_i$ AE variables $V_{i, 1}$, $V_{i, 2}$, ..., $V_{i, n_i}$. 
 
-The following figure provides a graphical diagram of this two-layer Synergy Area with FDR-controlled Evaluation (SAFE) framework to assess the safety profile. In this particular example, we have a total of $m = 3$ SAs in the top layer. At bottom, we have $n_1 = 3$, $n_2 = 4$, and $n_3 = 3$ AE variables within $\text{SA}_1$, $\text{SA}_2$ and $\text{SA}_3$, respectively. 
+The following figure provides a graphical diagram of this two-layer Synergy Area with FDR-controlled Evaluation (SAFE) framework to assess the safety profile. In this particular example, we have a total of $m = 3$ SAs in the top layer. At bottom, we have $n_1 = 3$, $n_2 = 4$, and $n_3 = 3$ AE variables within $SA_1$, $SA_2$ and $SA_3$, respectively. 
 
 ## Reference:
 
