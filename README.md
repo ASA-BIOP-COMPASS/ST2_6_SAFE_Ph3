@@ -34,7 +34,7 @@ End
 In this hypothetical case study, we consider a two-group Phase 3 clinical trial with 700 patients per group to evaluate efficacy and safety of a treatment versus placebo. The number of SAs $m$ is evaluated at $20$, and the number of AE variables $n$ within each SA is $10$. The nominal level for FDR control is set as $\alpha = 5\%$. When simulating data, we consider two AE terms within $SA_1$ and one AE term within $SA_2$ having much higher numbers in the treatment group than placebo. 
 
 ### 4.2. Results:
-Figures below present results from the first layer and the second layer of SAFE, respectively. The adjusted p-value of $SA_1$ from the first layer is $\breve{p}\_1 = 0.00085$, and the corresponding $q_1$ from the second layer is $0.017$, which is smaller than $\alpha = 5%$. 
+Figures below present results from the first layer and the second layer of SAFE, respectively. The adjusted p-value of $SA_1$ from the first layer is $\breve{p}\_1 = 0.00085$, and the corresponding $q_1$ from the second layer is $0.017$, which is smaller than $\alpha = 5%$. These results indicate that SAFE identifies potential safety concerns in $SA_1$ based on substantial evidence. 
 
 
 ## Reference:
