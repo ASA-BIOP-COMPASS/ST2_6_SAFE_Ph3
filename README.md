@@ -18,10 +18,10 @@ The following figure provides a graphical diagram of this two-layer SAFE framewo
 
 ### 3.2. The Algorithm of SAFE:
 
-The following algorithm streamlines the process of evaluating all SAs to check for potential safety concerns. Step 1 implements the procedure of the first layer to provide adjustment within each SA. Next, Step 2 follows the second layer to control FDR across all SAs. Finally, Step 3 conducts a decision-making process to evaluate if a specific SA has any safety findings. 
+The following algorithm streamlines the process of evaluating all SAs to check for potential safety concerns. Step 1 implements the procedure of the first layer to provide adjustment within each SA. Next, Step 2 implements the second layer to control FDR across all SAs. Finally, Step 3 conducts a decision-making process to evaluate whether a specific SA has any safety findings. 
 
 1. For each $SA_i$, $i = 1, ..., m$, do
-	1. Compute the raw $p$-value $p_{i, j}$ for each of the AE variable $j$ within this $SA_i$ ($j = 1, ..., n_i$).
+	1. Compute the raw $p$-value $p_{i, j}$ for each AE variable $j$ within this $SA_i$ ($j = 1, ..., n_i$).
 	2. Compute the adjusted $p$-values $\left({\widetilde{p}}\_{i, 1}, {\widetilde{p}}\_{i, 2}, ..., {\widetilde{p}}\_{i, n_i}\right)$ from $n_i$ raw $p$-values based on the Holm procedure.
 	3. Sort adjusted $p$-values in ascending order, and assign the second smallest adjusted $p$-value to $\breve{p}\_i$ as $\breve{p}\_i = \widetilde{p}^{(2)}\_{i}$. \
 End
@@ -31,10 +31,10 @@ End
 ## 4. A Case Study:
 
 ### 4.1. Setup:
-In this hypothetical case study, we consider a two-group Phase 3 clinical trial with 700 patients per group to evaluate efficacy and safety of a treatment versus placebo. The number of SAs $m$ is evaluated at $20$, and the number of AE variables $n$ within each SA is $10$. The nominal level for FDR control is set as $\alpha = 5\%$. When simulating data, we consider two AE terms within $SA_1$ and one AE term within $SA_2$ having much higher numbers in the treatment group than placebo. We consider at least two AEs with significant findings within an SA as substantial evidence for this SA. 
+In this hypothetical case study, we consider a two-group Phase 3 clinical trial with 700 patients per group to evaluate the efficacy and safety of a treatment versus placebo. The number of SAs $m$ is set to $20$, and the number of AE variables $n$ within each SA is $10$. The nominal level for FDR control is set to $\alpha = 5\%$. we assume that two AE terms within $SA_1$ and one AE term within $SA_2$ have a much higher incidence in the treatment group than in the placebo group. We regard at least two AEs with significant findings within an SA as substantial evidence for that SA.  
 
 ### 4.2. Results:
-Figures below present results from the first layer and the second layer of SAFE, respectively. The adjusted p-value of $SA_1$ from the first layer is $\breve{p}\_1 = 0.00085$, and the corresponding $q_1$ from the second layer is $0.017$, which is smaller than $\alpha = 5%$. These results indicate that SAFE identifies potential safety concerns in $SA_1$ based on substantial evidence. Additional medical review can be prioritized and tailored to this SA to confirm findings. 
+The figures below present results from the first layer and the second layer of SAFE, respectively. The adjusted p-value of $SA_1$ from the first layer is $\breve{p}\_1 = 0.00085$, and the corresponding $q_1$ from the second layer is $0.017$, which is smaller than $\alpha = 5%$. These results indicate that SAFE identifies potential safety concerns in $SA_1$ based on substantial evidence. Additional medical review can be prioritized and tailored to this SA to confirm the findings. 
 
 ## Reference:
 
