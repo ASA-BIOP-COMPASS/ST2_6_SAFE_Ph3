@@ -2,19 +2,19 @@
 Authors: Tianyu Zhan, Yabing Mai, Yihua Gu, Thao Doan and Xun Chen
 
 ## 1. The Motivating Question:
-A comprehensive and accurate assessment of safety is much more complicated than efficacy evaluation, not just due to a relatively large number of adverse event (AE) terms. For a specific reported AE, it contains extensive additional information, such as severity, serious or not, causality to the study drug, action taken for the study drug, related laboratory values and narratives. A standard approach is to generate some relevant standard summaries (e.g., incidence rates, exposure-adjusted rates, listings, narratives), and then conduct a detailed clinical review on the totality of data. It is of a great interest to provide a certain quantitative assistance to the heavy, tedious, and even subjective manual review.
+A comprehensive and accurate assessment of safety is much more complicated than the evaluation of efficacy, not just because of the relatively large number of adverse event (AE) terms. A specific reported AE comes with extensive additional information, such as severity, seriousness or not, causality to the study drug, action taken for the study drug, related laboratory values, and narratives. A standard approach is to generate some relevant standard summaries (e.g., incidence rates, exposure-adjusted rates, listings, narratives), and then conduct a detailed clinical review on the totality of data. It is of a great interest to provide quantitative assistance for the heavy, tedious, and even subjective manual review.
 
-## 2. Introduction of this Computational Method:
+## 2. Introduction to this Computational Method:
 
-Some quantitative methods are available to control the error rate of false positive findings and incorporate domain knowledge. Another strategy is Synergy Area with FDR-controlled Evaluation (SAFE; Zhan et al., 2026). The framework has a new feature of relying on substantial evidence to draw robust safety conclusions. Multiple clinically correlated findings are stronger than a single finding, even if it is extremely significant after multiplicity adjustment. This philosophy is well-accepted and commonly used in clinical practice. For example, the diagnosis of a heart attack is based on several symptoms and biomarkers (Daubert and Jeremias, 2010). 
+Some quantitative methods are available to control the false positive error rate and incorporate domain knowledge. Another strategy is Synergy Area with False Discovery Rate (FDR)-controlled Evaluation (SAFE; Zhan et al., 2026). A new feature of the framework is that it relies on substantial evidence to draw robust safety conclusions. Multiple clinically correlated findings are stronger evidence than a single finding, even if the latter is extremely significant after multiplicity adjustment. This philosophy is well-accepted and commonly used in clinical practice. For example, the diagnosis of a heart attack is based on several symptoms and biomarkers (Daubert and Jeremias, 2010). 
 
 ## 3. Illustration of this Computational Method:
 
-### 3.1. A two-layer Structure:
+### 3.1. A two-Layer Structure:
 
 Suppose that there are $m$ Synergy Areas (SAs) of interest, which are denoted as $SA_1$, $SA_2$, ..., $SA_m$. Its specific choice is flexible, and depends on the clinical interpretation of the safety profile. For example, one may use the System Organ Class (SOC), which is the highest level of adverse event (AE) coding terms in MedDRA (Medical Dictionary for Regulatory Activities), or the high-level group term in MedDRA. Some other candidate classifications are: the severity scale of AE, causality of AE to the study drug, corresponding action taken with the study drug, etc. Within each $SA_i$ ($i = 1, ..., m$), we have $n_i$ AE variables $V_{i, 1}$, $V_{i, 2}$, ..., $V_{i, n_i}$. 
 
-The following figure provides a graphical diagram of this two-layer Synergy Area with FDR-controlled Evaluation (SAFE) framework to assess the safety profile. In this particular example, we have a total of $m = 3$ SAs in the top layer. At bottom, we have $n_1 = 3$, $n_2 = 4$, and $n_3 = 3$ AE variables within $SA_1$, $SA_2$ and $SA_3$, respectively. 
+The following figure provides a graphical diagram of this two-layer SAFE framework to assess the safety profile. In this particular example, we have a total of $m = 3$ SAs in the top layer. At the bottom, we have $n_1 = 3$, $n_2 = 4$, and $n_3 = 3$ AE variables within $SA_1$, $SA_2$ and $SA_3$, respectively. 
 
 ### 3.2. The Algorithm of SAFE:
 
@@ -23,7 +23,7 @@ The following algorithm streamlines the process of evaluating all SAs to check f
 1. For each $SA_i$, $i = 1, ..., m$, do
 	1. Compute the raw $p$-value $p_{i, j}$ for each of the AE variable $j$ within this $SA_i$ ($j = 1, ..., n_i$).
 	2. Compute the adjusted $p$-values $\left({\widetilde{p}}\_{i, 1}, {\widetilde{p}}\_{i, 2}, ..., {\widetilde{p}}\_{i, n_i}\right)$ from $n_i$ raw $p$-values based on the Holm procedure.
-	4. Sort adjusted $p$-values in ascending order, and assign the second smallest adjusted $p$-value to $\breve{p}\_i$ as $\breve{p}\_i = \widetilde{p}^{(2)}\_{i}$. \
+	3. Sort adjusted $p$-values in ascending order, and assign the second smallest adjusted $p$-value to $\breve{p}\_i$ as $\breve{p}\_i = \widetilde{p}^{(2)}\_{i}$. \
 End
 2. Compute $q$-values $\left({q}\_{1}, {q}\_{2}, ..., {q}\_{m}\right)$ from $\left(\breve{p}\_{1}, \breve{p}\_{2}, ..., \breve{p}\_{m}\right)$ from all $m$ SAs based on Benjamini-Hochberg (BH) or Benjamini-Yekutieli (BY) procedure.   
 3. Declare that an $SA\_i$ ($i = 1, ..., m$) has safety signals, if ${q}\_{i} \leq \alpha$.  
