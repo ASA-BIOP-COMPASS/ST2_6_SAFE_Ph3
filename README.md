@@ -28,7 +28,7 @@ End
 2. Compute $q$-values $\left({q}\_{1}, {q}\_{2}, ..., {q}\_{m}\right)$ from $\left(\breve{p}\_{1}, \breve{p}\_{2}, ..., \breve{p}\_{m}\right)$ from all $m$ SAs based on Benjamini-Hochberg (BH) or Benjamini-Yekutieli (BY) procedure.   
 3. Declare that an $SA\_i$ ($i = 1, ..., m$) has safety signals, if ${q}\_{i} \leq \alpha$.  
 
-
+## 4. A Case Study:
 
 ## Reference:
 
