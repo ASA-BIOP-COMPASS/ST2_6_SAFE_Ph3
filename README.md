@@ -2,7 +2,7 @@
 Authors: Tianyu Zhan, Yabing Mai, Yihua Gu, Thao Doan and Xun Chen
 
 ## 1. The Motivating Question:
-Several retrospective research articles reported the phenomenon of “diminished treatment effect in Phase 3” based on multiple case studies. The commonly used estimator does not adjust for the selection bias of the preceding Phase 2 study with multiple groups, and substantially overestimates the efficacy of selected group(s). Such an optimistic assumption may mislead the design of Phase 3 without sufficient power to demonstrate potential treatment effects. 
+A comprehensive and accurate assessment of safety is much more complicated than efficacy evaluation, not just due to a relatively large number of adverse event (AE) terms. For a specific reported AE, it contains extensive additional information, such as severity, serious or not, causality to the study drug, action taken for the study drug, related laboratory values and narratives. A standard approach is to generate some relevant standard summaries (e.g., incidence rates, exposure-adjusted rates, listings, narratives), and then conduct a detailed clinical review on the totality of data. It is of a great interest to provide a certain quantitative assistance to the heavy, tedious, and even subjective manual review.
 
 
 
