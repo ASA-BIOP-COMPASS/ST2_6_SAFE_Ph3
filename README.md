@@ -16,6 +16,8 @@ Suppose that there are $m$ Synergy Areas (SAs) of interest, which are denoted as
 
 The following figure provides a graphical diagram of this two-layer SAFE framework to assess the safety profile. In this particular example, we have a total of $m = 3$ SAs in the top layer. At the bottom, we have $n_1 = 3$, $n_2 = 4$, and $n_3 = 3$ AE variables within $SA_1$, $SA_2$ and $SA_3$, respectively. 
 
+![Alt text for accessibility](1_figure/diagram.png)
+
 ### 3.2. The Algorithm of SAFE:
 
 The following algorithm streamlines the process of evaluating all SAs to check for potential safety concerns. Step 1 implements the procedure of the first layer to provide adjustment within each SA. Next, Step 2 implements the second layer to control FDR across all SAs. Finally, Step 3 conducts a decision-making process to evaluate whether a specific SA has any safety findings. 
