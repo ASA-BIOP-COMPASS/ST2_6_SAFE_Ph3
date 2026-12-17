@@ -40,9 +40,10 @@ In this hypothetical case study, we consider a two-group Phase 3 clinical trial 
 The figures below present results from the first layer and the second layer of SAFE, respectively. The adjusted p-value of $SA_1$ from the first layer is $\breve{p}\_1 = 0.00085$, and the corresponding $q_1$ from the second layer is $0.017$, which is smaller than $\alpha = 5%$. These results indicate that SAFE identifies potential safety concerns in $SA_1$ based on substantial evidence. Additional medical review can be prioritized and tailored to this SA to confirm the findings. 
 
 ![Alt text for accessibility](1_figure/1_layer_plot.png)
+*Figure 1: Results from the first layer of SAFE.*
 
 ![Alt text for accessibility](1_figure/2_layer_plot.png)
-
+*Figure 1: Results from the second layer of SAFE.*
 
 ## Reference:
 
